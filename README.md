@@ -24,9 +24,9 @@
 class Mela:
     def __init__(self):
         self.name = "Matamela Makhado"
-        self.role = "Final-Year BBIS Student @ STADIO Higher Education"
+        self.role = "BBIS Graduate @ STADIO Higher Education"
         self.founder_of = "Makhado Digital"
-        self.currently = "AI Intern @ FlyRank AI"
+        self.currently = "Former AI Intern @ FlyRank AI"
         self.strengths = ["Leadership", "Public Speaking", "Problem Solving"]
         self.hobbies = ["Photography", "Crochet", "Reading", "Formula 1"]
 
